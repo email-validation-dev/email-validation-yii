@@ -1,0 +1,56 @@
+{
+    "name": "email-validation/yii",
+    "description": "Yii 3 validation rule and Yii 2 validator for email-validation.org: refuses addresses that cannot receive email.",
+    "license": "MIT",
+    "type": "library",
+    "keywords": [
+        "email",
+        "email validation",
+        "yii",
+        "yii3",
+        "yii2",
+        "validator"
+    ],
+    "homepage": "https://email-validation.org/docs/guides/yii/",
+    "support": {
+        "email": "support@email-validation.org",
+        "docs": "https://email-validation.org/docs/guides/yii/",
+        "source": "https://github.com/email-validation-dev/email-validation-yii"
+    },
+    "require": {
+        "php": ">=8.1",
+        "email-validation/sdk": "^1.1"
+    },
+    "suggest": {
+        "yiisoft/validator": "^2.0, for the Yii 3 rule DeliverableEmail",
+        "yiisoft/yii2": "^2.0.56, for the Yii 2 validator DeliverableEmailValidator"
+    },
+    "conflict": {
+        "yiisoft/validator": "<2.0",
+        "yiisoft/yii2": "<2.0.56"
+    },
+    "autoload": {
+        "psr-4": {
+            "EmailValidation\\Yii\\": "src/"
+        }
+    },
+    "extra": {
+        "config-plugin-options": {
+            "source-directory": "config"
+        },
+        "config-plugin": {
+            "params": "params.php",
+            "di": "di.php"
+        }
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "authors": [
+        {
+            "name": "email-validation.org",
+            "email": "support@email-validation.org"
+        }
+    ]
+}
